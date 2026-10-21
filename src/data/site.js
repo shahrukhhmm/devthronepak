@@ -1,0 +1,21 @@
+export const companyName = 'DEVTHRONE'
+export const companyLegalName = 'DevThrone Technologies'
+export const companyTagline = 'Engineering Next-Gen Web, Mobile, AI & Digital Growth Engines'
+export const companyDescription = 'DevThrone is a premier technology & digital innovation agency delivering cutting-edge Web Development, Mobile Apps, SEO, Digital Marketing, AI Solutions, Cloud DevOps, and Enterprise Fleet Infrastructure.'
+
+export const email = 'shahrukh862001@gmail.com'
+export const contactEmail = 'contact@devthrone.com'
+export const phone = '+92 344 5566158'
+export const phoneRaw = '+923445566158'
+export const altPhone = '+92 370 0373331'
+export const altPhoneRaw = '+923700373331'
+export const whatsappUrl = 'https://wa.me/923445566158?text=Hello%20DevThrone%20Team,%20I%20would%20like%20to%20discuss%20a%20project%20with%20your%20company.'
+export const address = 'D 172 Block D, Satellite Town 6th Road, near Total Petrol Pump, Rawalpindi, Pakistan'
+
+export const linkedinUrl = 'https://linkedin.com/in/shahrukh-mehmood-2921bb22a'
+export const githubUrl = 'https://github.com/shahrukhhmm'
+export const livePortfolioUrl = 'https://devthrone.com'
+
+export const logoPath = '/dt logo.png'
+export const companyProfilePdf = '/letter head for devthrone-1 (1).pdf'
+export const founderCvPath = '/Shahrukh_Malik_Resume.pdf'
