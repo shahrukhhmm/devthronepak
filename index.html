@@ -1,37 +1,51 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" prefix="og: https://ogp.me/ns#">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="theme-color" content="#0a0a0c" />
+    <meta name="color-scheme" content="dark light" />
     
     <!-- Primary Meta Tags -->
-    <title>DevThrone — Enterprise Web, Mobile App, SEO, AI &amp; Marketing Agency</title>
-    <meta name="title" content="DevThrone — Enterprise Web, Mobile App, SEO, AI &amp; Marketing Agency" />
-    <meta name="description" content="DevThrone is a premier technology and digital agency delivering enterprise Web Applications, Mobile Apps (iOS/Android), Technical SEO, Growth Marketing, AI Integrations, and 200+ Multi-Domain Cloud Fleet DevOps." />
-    <meta name="keywords" content="DevThrone, DevThrone Technologies, Web Development Agency, Mobile App Development, Technical SEO, Digital Marketing, AI Solutions, RAG Architecture, Laravel Agency, React Developers, Flutter Apps, Multi-domain Fleet Management" />
+    <title>DevThrone — Enterprise Web Development, Mobile Apps, SEO, AI &amp; Marketing Agency</title>
+    <meta name="title" content="DevThrone — Enterprise Web Development, Mobile Apps, SEO, AI &amp; Marketing Agency" />
+    <meta name="description" content="DevThrone is a premier technology &amp; growth agency with 6+ years in the market. We engineer enterprise Web Applications, Flutter Mobile Apps, Technical SEO, AI/RAG solutions, Paid Marketing funnels, and manage 200+ multi-domain production fleets." />
+    <meta name="keywords" content="DevThrone, DevThrone Technologies, Web Development Agency, Mobile App Development, Flutter Developers, Laravel Agency, Technical SEO Services, Digital Marketing Company, AI Solutions, RAG Architecture, Cloud DevOps, Multi-domain Fleet Management, Rawalpindi, Islamabad, Pakistan, Dubai UAE" />
     <meta name="author" content="DevThrone Technologies" />
+    <meta name="publisher" content="DevThrone Technologies" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <link rel="canonical" href="https://devthrone.com/" />
+
+    <!-- Geo Targeting Meta Tags -->
+    <meta name="geo.region" content="PK-PB" />
+    <meta name="geo.placename" content="Rawalpindi" />
+    <meta name="geo.position" content="33.6366;73.0658" />
+    <meta name="ICBM" content="33.6366, 73.0658" />
 
     <!-- Open Graph / Facebook / LinkedIn -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://devthrone.com/" />
     <meta property="og:site_name" content="DevThrone Technologies" />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:title" content="DevThrone — Enterprise Web, Mobile App, SEO, AI &amp; Marketing Agency" />
-    <meta property="og:description" content="Engineering high-scale digital solutions: Web &amp; SaaS, Mobile Apps, SEO Search Dominance, Growth Marketing, and AI integrations." />
-    <meta property="og:image" content="/dt logo.png" />
-    <meta property="og:image:secure_url" content="/dt logo.png" />
-    <meta property="og:image:alt" content="DevThrone Logo" />
+    <meta property="og:title" content="DevThrone — Enterprise Web Development, Mobile Apps, SEO, AI &amp; Marketing Agency" />
+    <meta property="og:description" content="Engineering high-scale digital solutions: Web &amp; SaaS, Mobile Apps, Technical SEO, Performance Marketing, AI integrations, and 200+ live web fleet management." />
+    <meta property="og:image" content="https://devthrone.com/dt%20logo.png" />
+    <meta property="og:image:secure_url" content="https://devthrone.com/dt%20logo.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="1024" />
+    <meta property="og:image:alt" content="DevThrone Technologies - Official DT Logo" />
 
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://devthrone.com/" />
-    <meta name="twitter:title" content="DevThrone — Enterprise Web, Mobile App, SEO, AI &amp; Marketing Agency" />
-    <meta name="twitter:description" content="Engineering high-scale digital solutions: Web &amp; SaaS, Mobile Apps, SEO Search Dominance, Growth Marketing, and AI integrations." />
-    <meta name="twitter:image" content="/dt logo.png" />
-    <meta name="twitter:image:alt" content="DevThrone Logo" />
+    <meta name="twitter:title" content="DevThrone — Enterprise Web Development, Mobile Apps, SEO, AI &amp; Marketing Agency" />
+    <meta name="twitter:description" content="Engineering high-scale digital solutions: Web &amp; SaaS, Mobile Apps, Technical SEO, Performance Marketing, AI integrations, and 200+ live web fleet management." />
+    <meta name="twitter:image" content="https://devthrone.com/dt%20logo.png" />
+    <meta name="twitter:image:alt" content="DevThrone Technologies Logo" />
 
     <!-- Favicon & Icons -->
     <link rel="icon" type="image/png" href="/dt logo.png" />
@@ -42,7 +56,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-    <!-- JSON-LD Structured Data Schema -->
+    <!-- Complete JSON-LD Schema Suite (Organization, WebSite, ProfessionalService, FAQPage) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -51,36 +65,211 @@
           "@type": "Organization",
           "@id": "https://devthrone.com/#organization",
           "name": "DevThrone Technologies",
-          "alternateName": ["DevThrone", "DEVTHRONE"],
+          "alternateName": ["DevThrone", "DEVTHRONE", "DevThrone Agency"],
           "url": "https://devthrone.com/",
-          "logo": "https://devthrone.com/dt%20logo.png",
-          "email": "mailto:shahrukh862001@gmail.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://devthrone.com/#logo",
+            "url": "https://devthrone.com/dt%20logo.png",
+            "caption": "DevThrone Logo",
+            "width": "1024",
+            "height": "1024"
+          },
+          "image": {
+            "@id": "https://devthrone.com/#logo"
+          },
+          "email": "shahrukh862001@gmail.com",
           "telephone": "+923445566158",
+          "foundingDate": "2020",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "D 172 Block D, Satellite Town 6th Road, near Total Petrol Pump",
             "addressLocality": "Rawalpindi",
+            "addressRegion": "Punjab",
+            "postalCode": "46000",
             "addressCountry": "PK"
           },
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "telephone": "+92-344-5566158",
+              "contactType": "customer service",
+              "email": "shahrukh862001@gmail.com",
+              "availableLanguage": ["English", "Urdu"]
+            }
+          ],
+          "sameAs": [
+            "https://linkedin.com/in/shahrukh-mehmood-2921bb22a",
+            "https://github.com/shahrukhhmm"
+          ],
           "knowsAbout": [
-            "Web Development & SaaS Platforms",
-            "Mobile App Development (iOS & Android)",
+            "Custom Web & SaaS Platform Engineering",
+            "Cross-Platform Mobile App Development (iOS & Android)",
             "Technical SEO & Search Dominance",
-            "Digital Growth Marketing & PPC Ads",
-            "Artificial Intelligence & RAG Pipelines",
+            "Growth Digital Marketing & PPC Ads",
+            "AI Solutions & RAG Integrations",
             "Cloud DevOps & 200+ Multi-Domain Fleet Management",
-            "Laravel, React, Node.js, Flutter"
+            "Laravel, React.js, Next.js, Node.js, Flutter"
           ]
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://devthrone.com/#localBusiness",
+          "name": "DevThrone Technologies",
+          "url": "https://devthrone.com/",
+          "logo": "https://devthrone.com/dt%20logo.png",
+          "image": "https://devthrone.com/dt%20logo.png",
+          "telephone": "+923445566158",
+          "priceRange": "$$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "D 172 Block D, Satellite Town 6th Road, near Total Petrol Pump",
+            "addressLocality": "Rawalpindi",
+            "addressRegion": "Punjab",
+            "postalCode": "46000",
+            "addressCountry": "PK"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "33.6366",
+            "longitude": "73.0658"
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ],
+              "opens": "09:00",
+              "closes": "19:00"
+            }
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "Pakistan"
+            },
+            {
+              "@type": "Country",
+              "name": "United Arab Emirates"
+            },
+            {
+              "@type": "Country",
+              "name": "United States"
+            },
+            {
+              "@type": "Country",
+              "name": "United Kingdom"
+            }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "DevThrone Digital Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Custom Web & SaaS Engineering",
+                  "description": "High-scale web platforms engineered for speed, security, and conversion using Laravel, React, Next.js, and Node.js."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Mobile App Development",
+                  "description": "Cross-platform iOS and Android mobile applications built using Flutter and React Native."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Technical SEO & Search Dominance",
+                  "description": "Comprehensive technical audits, multi-domain schema markups, speed optimization, and SERP keyword ranking."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Digital Marketing & Paid Ads",
+                  "description": "Omnichannel Google Search/Display ads, Meta ads, conversion rate optimization, and high-converting funnels."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "AI Solutions & RAG Integrations",
+                  "description": "LLM integrations, Retrieval-Augmented Generation (RAG), vector databases, and n8n workflow automations."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Cloud DevOps & Fleet Infrastructure",
+                  "description": "Zero-downtime multi-domain fleet management powering 200+ live websites with Cloudflare WAF and AWS cloud."
+                }
+              }
+            ]
+          }
         },
         {
           "@type": "WebSite",
           "@id": "https://devthrone.com/#website",
           "url": "https://devthrone.com/",
           "name": "DevThrone — Enterprise Digital & Software Agency",
+          "description": "Official company website of DevThrone Technologies, presenting 6+ years in the market, 200+ live web fleet, mobile apps, technical SEO, and AI pipelines.",
           "publisher": {
             "@id": "https://devthrone.com/#organization"
           },
           "inLanguage": "en-US"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://devthrone.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What services does DevThrone provide?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "DevThrone provides end-to-end digital services including custom Web & SaaS engineering, iOS & Android mobile app development with Flutter, technical SEO optimization, paid performance marketing (Google & Meta Ads), AI solutions with RAG architecture, and 200+ multi-domain cloud DevOps fleet management."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long has DevThrone been operating in the market?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "DevThrone has been actively operating and delivering enterprise-grade software and growth marketing solutions for over 6 years (since 2020), successfully deploying over 120+ production systems globally."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can DevThrone manage large multi-domain website fleets?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, DevThrone manages an active production fleet of over 200+ websites with automated Cloudflare edge caching, central SEO content placement dashboards, and 99.9% uptime guarantees."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I contact DevThrone to start a project?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can reach DevThrone directly via email at shahrukh862001@gmail.com, call or WhatsApp at +92 344 5566158, or submit an inquiry through the interactive contact form on devthrone.com."
+              }
+            }
+          ]
         }
       ]
     }

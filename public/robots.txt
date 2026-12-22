@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shahrukhmm-portfolio.netlify.app/sitemap.xml
+# Sitemap
+Sitemap: https://devthrone.com/sitemap.xml

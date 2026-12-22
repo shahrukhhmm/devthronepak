@@ -1,12 +1,28 @@
 import { ArrowUpRight, Menu, MessageCircle, Moon, Sun, X, PhoneCall } from 'lucide-react'
 import { phoneRaw, whatsappUrl, companyName, logoPath } from '../data/site'
 
-export default function Header({ theme, toggleTheme, mobileMenuOpen, setMobileMenuOpen }) {
+export default function Header({ theme, toggleTheme, mobileMenuOpen, setMobileMenuOpen, showingPrivacy, onNavigate }) {
+  const handleAnchor = (e, hash) => {
+    setMobileMenuOpen(false)
+    if (showingPrivacy && onNavigate) {
+      e.preventDefault()
+      onNavigate(`/${hash}`)
+    }
+  }
+
+  const handleHome = (e) => {
+    setMobileMenuOpen(false)
+    if (showingPrivacy && onNavigate) {
+      e.preventDefault()
+      onNavigate('/')
+    }
+  }
+
   return (
     <header className="site-header">
       <div className="container site-header-inner">
         <div className="brand-wrapper">
-          <a href="#home" className="brand-link" aria-label="DevThrone Home">
+          <a href="#home" onClick={handleHome} className="brand-link" aria-label="DevThrone Home">
             <img 
               src={logoPath} 
               alt="DevThrone Logo" 
@@ -24,12 +40,12 @@ export default function Header({ theme, toggleTheme, mobileMenuOpen, setMobileMe
         </div>
 
         <nav className="nav-links" aria-label="Main Navigation">
-          <a href="#services">Services</a>
-          <a href="#projects">Work &amp; Portfolio</a>
-          <a href="#fleet">200+ Fleet</a>
-          <a href="#about">About Company</a>
-          <a href="#methodology">Process</a>
-          <a href="#contact">Contact</a>
+          <a href="#services" onClick={(e) => handleAnchor(e, '#services')}>Services</a>
+          <a href="#products" onClick={(e) => handleAnchor(e, '#products')}>Our Products</a>
+          <a href="#projects" onClick={(e) => handleAnchor(e, '#projects')}>Work &amp; Portfolio</a>
+          <a href="#fleet" onClick={(e) => handleAnchor(e, '#fleet')}>200+ Fleet</a>
+          <a href="#about" onClick={(e) => handleAnchor(e, '#about')}>About</a>
+          <a href="#contact" onClick={(e) => handleAnchor(e, '#contact')}>Contact</a>
         </nav>
 
         <div className="header-actions">
@@ -72,13 +88,14 @@ export default function Header({ theme, toggleTheme, mobileMenuOpen, setMobileMe
       {/* Mobile Navigation Drawer */}
       <div className={`mobile-nav-drawer ${mobileMenuOpen ? 'open' : ''}`}>
         <div className="mobile-links">
-          <a href="#home" onClick={() => setMobileMenuOpen(false)}>Home</a>
-          <a href="#services" onClick={() => setMobileMenuOpen(false)}>Services</a>
-          <a href="#projects" onClick={() => setMobileMenuOpen(false)}>Portfolio &amp; Work</a>
-          <a href="#fleet" onClick={() => setMobileMenuOpen(false)}>200+ Multi-Domain Fleet</a>
-          <a href="#about" onClick={() => setMobileMenuOpen(false)}>About DevThrone</a>
-          <a href="#methodology" onClick={() => setMobileMenuOpen(false)}>Our Process</a>
-          <a href="#contact" onClick={() => setMobileMenuOpen(false)}>Contact Us</a>
+          <a href="#home" onClick={handleHome}>Home</a>
+          <a href="#services" onClick={(e) => handleAnchor(e, '#services')}>Services</a>
+          <a href="#products" onClick={(e) => handleAnchor(e, '#products')}>Our Products (Chidiya Udd)</a>
+          <a href="#projects" onClick={(e) => handleAnchor(e, '#projects')}>Portfolio &amp; Work</a>
+          <a href="#fleet" onClick={(e) => handleAnchor(e, '#fleet')}>200+ Multi-Domain Fleet</a>
+          <a href="#about" onClick={(e) => handleAnchor(e, '#about')}>About DevThrone</a>
+          <a href="/privacy-policy/chidiya-udd" onClick={(e) => { if (onNavigate) { e.preventDefault(); onNavigate('/privacy-policy/chidiya-udd') } }}>Privacy Policy</a>
+          <a href="#contact" onClick={(e) => handleAnchor(e, '#contact')}>Contact Us</a>
         </div>
 
         <div className="mobile-actions">

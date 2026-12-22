@@ -1,4 +1,8 @@
 /about /#about 302
 /portfolio /#projects 302
 /services /#skills 302
+/products /#products 302
 /contact /#contact 302
+/privacy /privacy-policy/chidiya-udd 301
+/privacy-policy /privacy-policy/chidiya-udd/index.html 200
+/privacy-policy/chidiya-udd /privacy-policy/chidiya-udd/index.html 200

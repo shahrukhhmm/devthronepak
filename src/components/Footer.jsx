@@ -10,7 +10,21 @@ import {
   companyProfilePdf 
 } from '../data/site'
 
-export default function Footer() {
+export default function Footer({ onNavigate, showingPrivacy }) {
+  const handleAnchor = (e, hash) => {
+    if (showingPrivacy && onNavigate) {
+      e.preventDefault()
+      onNavigate(`/${hash}`)
+    }
+  }
+
+  const handlePolicy = (e) => {
+    if (onNavigate) {
+      e.preventDefault()
+      onNavigate('/privacy-policy/chidiya-udd')
+    }
+  }
+
   return (
     <footer className="site-footer">
       <div className="container footer-top-grid">
@@ -59,13 +73,13 @@ export default function Footer() {
         </div>
 
         <div className="footer-links-col">
-          <h4 className="footer-col-title">Company</h4>
+          <h4 className="footer-col-title">Products &amp; Company</h4>
           <ul>
-            <li><a href="#about">About DevThrone</a></li>
-            <li><a href="#projects">Client Portfolio &amp; Case Studies</a></li>
-            <li><a href="#fleet">200+ Fleet Showcase</a></li>
-            <li><a href="#methodology">Our 4-Step Process</a></li>
-            <li><a href="#skills">Tech Stack Matrix</a></li>
+            <li><a href="#products" onClick={(e) => handleAnchor(e, '#products')}>Our Products — Chidiya Udd</a></li>
+            <li><a href="/privacy-policy/chidiya-udd" onClick={handlePolicy}>Privacy Policy (Google Play)</a></li>
+            <li><a href="#about" onClick={(e) => handleAnchor(e, '#about')}>About DevThrone</a></li>
+            <li><a href="#projects" onClick={(e) => handleAnchor(e, '#projects')}>Client Portfolio &amp; Case Studies</a></li>
+            <li><a href="#fleet" onClick={(e) => handleAnchor(e, '#fleet')}>200+ Fleet Showcase</a></li>
             <li><a href={companyProfilePdf} target="_blank" rel="noreferrer">Download Company Profile</a></li>
           </ul>
         </div>
@@ -98,7 +112,8 @@ export default function Footer() {
         </div>
 
         <div className="footer-legal-links">
-          <span>Web · App · SEO · Marketing · AI · DevOps</span>
+          <a href="/privacy-policy/chidiya-udd" onClick={handlePolicy} style={{ color: 'var(--accent)' }}>Privacy Policy</a>
+          <span> · Web · App · SEO · Marketing · AI · DevOps</span>
         </div>
 
         <button

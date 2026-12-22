@@ -1,14 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+  <!-- Homepage & Core Landing -->
   <url>
-    <loc>https://shahrukhmm-portfolio.netlify.app/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <loc>https://devthrone.com/</loc>
+    <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <!-- Main Services Anchor -->
   <url>
-    <loc>https://shahrukhmm-portfolio.netlify.app/Shahrukh_Malik_Resume.pdf</loc>
-    <lastmod>2026-10-14</lastmod>
+    <loc>https://devthrone.com/#services</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- Portfolio / Case Studies Anchor -->
+  <url>
+    <loc>https://devthrone.com/#projects</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- 200+ Fleet Showcase Anchor -->
+  <url>
+    <loc>https://devthrone.com/#fleet</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- About DevThrone Anchor -->
+  <url>
+    <loc>https://devthrone.com/#about</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Tech Stack & Marketing Matrix Anchor -->
+  <url>
+    <loc>https://devthrone.com/#skills</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- 6-Year Market Experience Anchor -->
+  <url>
+    <loc>https://devthrone.com/#experience</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Contact & RFP Anchor -->
+  <url>
+    <loc>https://devthrone.com/#contact</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <!-- Our Products Anchor -->
+  <url>
+    <loc>https://devthrone.com/#products</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- Privacy Policy (Chidiya Udd / Google Play) -->
+  <url>
+    <loc>https://devthrone.com/privacy-policy/chidiya-udd</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
